@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- notifications, Material Symbols Rounded, Copyright Google LLC, Apache-2.0 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="18dp"
+    android:height="18dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960">
+    <group
+        android:pivotX="480"
+        android:scaleX="1.15"
+        android:translateY="960">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M200,-200 Q183,-200 171.5,-211.5 T160,-240 Q160,-257 171.5,-268.5 T200,-280 H240 V-560 Q240,-643 290,-707.5 T420,-792 V-820 Q420,-845 437.5,-862.5 T480,-880 Q505,-880 522.5,-862.5 T540,-820 V-792 Q620,-772 670,-707.5 T720,-560 V-280 H760 Q777,-280 788.5,-268.5 T800,-240 Q800,-223 788.5,-211.5 T760,-200 H200 Z M480,-80 Q447,-80 423.5,-103.5 T400,-160 H560 Q560,-127 536.5,-103.5 T480,-80 Z M320,-280 H640 V-560 Q640,-626 593,-673 T480,-720 Q414,-720 367,-673 T320,-560 V-280 Z" />
+    </group>
+</vector>
