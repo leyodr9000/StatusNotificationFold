@@ -1,10 +1,10 @@
 # 状态通知折叠
 
-给小米 15 的 PixelOS 通知栏加一个可展开的「状态通知」区。通知栏底部的左侧按钮打开系统历史通知，右侧铃铛展开或收起选中的通知。
+给 PixelOS Android 17 的通知栏加一个可展开的「状态通知」区。通知栏底部的左侧按钮打开系统历史通知，右侧铃铛展开或收起选中的通知。
 
 ## 下载和安装
 
-从 [GitHub Releases](https://github.com/leyodr9000/StatusNotificationFold/releases/latest) 下载 APK。当前版本在小米 15（dada）的 PixelOS Android 17 上实测。模块入口检查机型 `dada` 和 Android API 37，需要支持 libxposed API 102 的 LSPosed。
+从 [GitHub Releases](https://github.com/leyodr9000/StatusNotificationFold/releases/latest) 下载 APK。模块适配目标是 PixelOS Android 17（API 37），需要支持 libxposed API 102 的 LSPosed，以及与模块匹配的 SystemUI 接口。实机验证范围为小米 15（dada）。
 
 1. 安装 APK。
 2. 在 LSPosed 启用模块，作用域选择「系统界面」`com.android.systemui`。

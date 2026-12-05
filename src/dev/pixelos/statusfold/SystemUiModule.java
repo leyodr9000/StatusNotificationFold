@@ -19,7 +19,7 @@ public final class SystemUiModule extends XposedModule {
     @Override
     public void onPackageReady(PackageReadyParam param) {
         if (!mainSystemUi || !param.isFirstPackage() || !"com.android.systemui".equals(param.getPackageName())
-                || Build.VERSION.SDK_INT != 37 || !"dada".equals(Build.DEVICE)) {
+                || Build.VERSION.SDK_INT != 37) {
             return;
         }
 
@@ -76,7 +76,7 @@ public final class SystemUiModule extends XposedModule {
                 if (Boolean.TRUE.equals(result)) actions.update(chain.getArg(0));
                 return result;
             }));
-            log(Log.INFO, TAG, "Installed on dada Android 17");
+            log(Log.INFO, TAG, "Installed in Android 17 SystemUI");
         } catch (ReflectiveOperationException | RuntimeException | LinkageError error) {
             for (HookHandle handle : handles) {
                 handle.unhook();
